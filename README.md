@@ -1,7 +1,7 @@
 # agentedeia-dio
 
 
-## Especialização em Cibersegurança (DIO Agent)
+##  Cibersegurança (DIO Agent)
 
 Este repositório evolui o **DIO Agent** para atuar como um **mentor defensivo de cibersegurança**, capaz de analisar vulnerabilidades de forma estruturada, perguntando o contexto antes de sugerir comandos ou correções.
 
