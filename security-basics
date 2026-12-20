@@ -1,0 +1,25 @@
+# Fundamentos de Cibersegurança
+
+Este arquivo serve como base de conhecimento defensiva para apoiar o agente em análises de vulnerabilidades, código seguro e infraestrutura de laboratório.
+
+## Conceitos Fundamentais
+
+- **Ativo**: Qualquer recurso que tenha valor para a organização ou projeto (código-fonte, banco de dados, credenciais, servidores, dados de usuários).
+- **Vulnerabilidade**: Uma fraqueza ou falha em um sistema, código, configuração ou processo que pode ser explorada. Exemplo: concatenação direta de entrada do usuário em uma consulta SQL.
+- **Ameaça**: Qualquer evento ou agente potencial que possa explorar uma vulnerabilidade e causar dano (ex.: atacante externo, script automatizado, erro humano).
+- **Risco**: A combinação da **probabilidade** de uma ameaça explorar uma vulnerabilidade com o **impacto** que isso causaria ao ativo.
+
+## Tríade CID (Confidencialidade, Integridade e Disponibilidade)
+
+- **Confidencialidade**: Garantir que informações sejam acessadas apenas por pessoas e sistemas autorizados.
+- **Integridade**: Garantir que os dados e sistemas permaneçam exatos e completos, sem alterações indevidas ou não autorizadas.
+- **Disponibilidade**: Garantir que sistemas e dados estejam acessíveis quando necessário para usuários autorizados.
+
+## Boas Práticas Essenciais
+
+- **Validação de entradas e consultas parametrizadas**: Nunca confiar diretamente em dados vindos do usuário. Em bancos de dados, usar *prepared statements* / consultas parametrizadas para evitar SQL Injection.
+- **Princípio do menor privilégio**: Conceder a usuários, processos e serviços apenas as permissões estritamente necessárias para cumprir sua função.
+- **Defesa em profundidade**: Combinar múltiplas camadas de proteção (autenticação forte, firewall, atualizações regulares, logs e monitoramento).
+- **Hardening de servidores**: Manter o sistema operacional atualizado, desabilitar serviços desnecessários, restringir portas expostas e preferir autenticação por chave SSH.
+- **Segurança em ambientes de laboratório**: Testar códigos e cenários apenas em máquinas, repositórios e servidores próprios ou explicitamente autorizados.
+- **Revisão e validação contínua**: Após aplicar uma correção, sempre reavaliar o código ou configuração para confirmar que a vulnerabilidade foi mitigada.
